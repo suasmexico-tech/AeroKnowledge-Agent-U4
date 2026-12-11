@@ -1,0 +1,14 @@
+leer_ticket | {"ticket_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_ticket | {"ticket_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_ticket | {"ticket_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_ticket | {"ticket_id": "INVALIDO-999"} | ✔ la herramienta la rechazó con un error claro
+leer_ticket | {"ticket_id": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": "X-999"} | ✔ la herramienta la rechazó con un error claro
+evaluar_ambiguedad_mro | {"sistema_ata": "", "sintoma": "vibración en alerón"} | ✔ la herramienta la rechazó con un error claro
+evaluar_ambiguedad_mro | {"sistema_ata": "RRHH-01", "sintoma": "vibración en alerón"} | ✔ la herramienta la rechazó con un error claro
+evaluar_ambiguedad_mro | {"sistema_ata": "ATA-27", "sintoma": "corto"} | ✔ la herramienta la rechazó con un error claro
+buscar_antecedentes_mro | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_antecedentes_mro | {"consulta": "ab"} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion_mcp | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion_mcp | {"consulta": "a"} | ✔ la herramienta la rechazó con un error claro

@@ -1,0 +1,16 @@
+
+# Secretos y entorno local
+.env
+.env.*
+!.env.example
+
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Bases de datos locales y temporales
+*.sqlite
+*.db
+.ipynb_checkpoints/

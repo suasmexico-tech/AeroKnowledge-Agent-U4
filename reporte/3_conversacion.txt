@@ -1,0 +1,20 @@
+👤 Tú: ¿Cuál es la versión más reciente de langgraph en PyPI y qué dice la documentación sobre agregar memoria a un agente?
+🤖 Agente: Como asistente especializado en triage y recuperación de antecedentes técnicos MRO (Mantenimiento, Reparación y Operaciones), mi alcance se limita a la gestión de discrepancias técnicas, documentación de sistemas aeronáuticos y procedimientos de mantenimiento.
+
+La consulta sobre **LangGraph** (una librería de desarrollo de agentes de IA) está fuera de mi dominio técnico. Para obtener información precisa y actualizada sobre versiones de paquetes de Python o documentación de desarrollo de software, te recomiendo consultar directamente:
+
+1.  **PyPI (Python Package Index):** [pypi.org](https://pypi.org/) para verificar la versión más reciente.
+2.  **Documentación oficial de LangChain/LangGraph:** [langchain-ai.github.io/langgraph/](https://langchain-ai.github.io/langgraph/) donde encontrarás las guías específicas sobre persistencia y memoria.
+
+Si tienes alguna discrepancia técnica relacionada con sistemas aeronáuticos, manuales de mantenimiento (AMM/IPC) o procesos de taller, estaré encantado de ayudarte a gestionarla.
+
+👤 Tú: Recuerda que prefiero respuestas cortas y en español.
+🔧 Herramienta llamada: recordar_dato_del_usuario({"clave": "preferencia_respuesta", "valor": "corta y en español"})
+   ↳ {"guardado": "preferencia_respuesta"}
+🤖 Agente: Entendido. He guardado tu preferencia: respuestas cortas y en español. ¿En qué puedo ayudarte hoy?
+
+👤 Tú: En otra conversación: ¿qué recuerdas de mí?
+🔧 Herramienta llamada: consultar_datos_del_usuario({})
+   ↳ {"preferencia_respuesta": "corta y en español"}
+🤖 Agente: Recuerdo que prefieres que mis respuestas sean cortas y en español.
+
